@@ -1,6 +1,5 @@
-package com.projects.bookapp.ui.theme
+package com.projects.bookapp.presentation.theme
 
-import android.app.Activity
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme

@@ -1,4 +1,4 @@
-package com.projects.bookapp.ui.theme
+package com.projects.bookapp.presentation.theme
 
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle
